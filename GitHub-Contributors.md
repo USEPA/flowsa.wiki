@@ -24,7 +24,7 @@ After creating a new FlowByActivity dataframe, users should update
 
 ## Creating a FlowBySector Dataset
 
-Creating a FlowBySector dataset requires 2-4 files, where “datasource” is the name of your dataset.
+Creating a FlowBySector dataset requires 3-5 files, where “datasource” is the name of your dataset.
 1. [flowsa/data/flowbysectormethods/datasource.yaml](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectormethods) \
 A yaml file with instructions on how to attribute environmental data to North American Industrial Classification (NAICS) Codes
 
