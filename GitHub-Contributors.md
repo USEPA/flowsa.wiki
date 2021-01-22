@@ -1,3 +1,7 @@
+# Contributors
+Add code to the package by forking this repository. 
+
+## Creating a FlowByActivity Dataset
 Creating a FlowByActivity dataset requires three files, where “datasource” is the name of your dataset.
 
 1. [flowsa/data/flowbyactivitymethods/datasource.yaml](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) \
