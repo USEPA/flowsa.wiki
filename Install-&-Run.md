@@ -10,4 +10,7 @@ From command line, run:
 You can test the installation by opening a Python console and entering
 > import flowsa
 
-If no error is returned, the libraries are installed. See [example files](https://github.com/USEPA/flowsa/tree/master/examples) for an example of the use of the module.
+If using PyCharm, first go to: 
+> Tools > "Python or Debug Console"
+
+rather than using the default command terminal, otherwise you'll encounter `import: command not found`. If no error is returned, the libraries are installed. See [example files](https://github.com/USEPA/flowsa/tree/master/examples) for an example of the use of the module.
