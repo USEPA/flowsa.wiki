@@ -1,5 +1,5 @@
 # Contributors
-Add code to the package by forking this repository. 
+Add code to the package by [forking](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repository. 
 
 ## Description of flowsa Outputs
 Datasets from flowsa are saved as parquets in one of two formats, either as a [FlowByActivity](https://github.com/USEPA/flowsa#flowbyactivity-datasets) or a [FlowBySector](https://github.com/USEPA/flowsa#flowbysector-datasets). Follow the respective links for a list of available datasets.
