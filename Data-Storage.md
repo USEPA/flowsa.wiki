@@ -1,5 +1,7 @@
 # Local Storage
-As a developer, all FlowByActivity and FlowBySector [files](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors) are stored locally, outside the package.  
+As a developer, all FlowByActivity and FlowBySector [files](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors) are stored locally, outside the package. To check where the files are stored, run the following code in the python console: \
+`import appdirs` \
+`appdirs.user_data_dir()`
 
 # Remote Storage
 Final FlowByActivity and FlowBySector output files for each version of flowsa are stored on [Data Commons](https://edap-ord-data-commons.s3.amazonaws.com/index.html?prefix=flowsa/), an Amazon AWS s3 server. Data files are stored in parquet format, as this file type is smaller and faster to read than traditional file types, such as a csv. Please refer to this [example](https://github.com/USEPA/flowsa/wiki/Example-Code#reading-parquet-files) on how to read a parquet and convert to a csv.
