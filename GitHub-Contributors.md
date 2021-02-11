@@ -6,7 +6,7 @@ Datasets from flowsa are saved as parquets in one of two formats, either as a [F
 
 ### Creating a FlowByActivity Dataset
 
-1. Write "instructions" for how to find the original data source being imported (i.e. a webpage). Write out the instructions in a .yaml file in the [flowbyactivitymethods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) folder. See the [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/README.md) for configuration information of the .yaml.
+1. Write "instructions" for how to find the original data source being imported (i.e. a webpage). Write out the instructions in a yaml file in the [flowbyactivitymethods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) folder. See the [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/README.md) for configuration information of the yaml.
 
 1. Write any functions needed to help pull, parse, and format the data in a single [script](https://github.com/USEPA/flowsa/tree/master/flowsa) with the same SourceName as that used in the flowbyactivitymethods yaml. Any functions written in this script should be called on in the method yaml. Each function name should be unique, not only in the script for the SourceName, but unique to the entire package.
 
@@ -21,17 +21,17 @@ Datasets from flowsa are saved as parquets in one of two formats, either as a [F
 Within the package, there are cases where a csv of a data source is directly loaded into flowsa and stored in an [External Data](https://github.com/USEPA/flowsa/tree/master/flowsa/data/external_data) folder. These exceptions occur when data has already been scraped and parsed for a different project. As the data is saved in flowsa and not imported from an external source, like a website, rather than running FlowByActivity.py, a separate script is written in the [scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowByActivity_Datasets) folder. 
 * An example of creating a FlowByActivity dataset using an individual script is the [2014 Generator-Based Characterization of Commercial Sector Disposal and Diversion in California](https://github.com/USEPA/flowsa/blob/master/scripts/FlowByActivity_Datasets/write_FBA_California_Commercial_bySector.py).
 
+### Creating a FlowByActivity Crosswalk
+A crosswalk linking a FlowByActivity's unique FlowNames to NAICS is required for each FlowByActivity.
+
+1. Generate a csv mapping each activity name in the FlowByActivity to NAICS 2012 codes and save in the [activitytosectormapping](https://github.com/USEPA/flowsa/tree/master/flowsa/data/activitytosectormapping) folder. These mapping files are only necessary for datasets that are not already NAICS based. It must be specified if the activities are NAICS-like in the [Source Catalog](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml). 
+    * Each mapping file is created with a .py file in the [Scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowByActivity_Crosswalks) folder. 
+    * The mapping files do not include ratios for how an activity is mapped to a NAICS code in the event there are more than one NAICS related to an activity. Instead, ratios are created through the FlowBySector methodology. 
+
 ### Creating a FlowBySector Dataset
 
-Creating a FlowBySector dataset requires 3-5 files, where “datasource” is the name of your dataset.
-1. [flowsa/data/flowbysectormethods/datasource.yaml](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectormethods) \
-A yaml file with instructions on how to attribute environmental data to North American Industrial Classification (NAICS) Codes
-
-1. [flowsa/data/activitytosectormapping/datasource.csv](https://github.com/USEPA/flowsa/tree/master/flowsa/data/activitytosectormapping) \
-CSV crosswalks for activities to NAICS for all FlowByActivity datasets called on in the FlowBySector yaml
-
-1. (Optional): [flowsa/data/flowbysectoractivitysets/datasource.csv](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectoractivitysets) \
-A csv that contains the activity names that belong in each yaml activity set
+1. Write "instructions" for how to attribute environmental data in the FlowByActivity datasets to North American Industrial Classification (NAICS) Codes. Write out the instructions in a yaml file in the [flowbysectormethods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectormethods) folder. See the [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbysectormethods/README.md) for configuration information of the yaml.
+    * Data in a FlowByActivity dataset are converted to NAICS based on the values in the 'FlowName' column. There are two options for identifying which 'FlowNames' to allocate in an activity set in the method yaml. The first method is to manually list out the FlowNames. The second option is to create a csv with FlowNames and the activity set they belong to, saving the csv in the [flowbysectoractivitysets](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectoractivitysets) folder. The scripts to generate the flowbysectoractivitysets are written in the [Scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowBySector_Activity_Sets) folder. 
 
 1. (Optional): [flowsa/datasource.py](https://github.com/USEPA/flowsa/tree/master/flowsa) \
 Functions written specifically for the datasource to help allocate data to NAICS
