@@ -31,29 +31,13 @@ A crosswalk linking a FlowByActivity's unique FlowNames to NAICS is required for
 ### Creating a FlowBySector Dataset
 
 1. Write "instructions" for how to attribute environmental data in the FlowByActivity datasets to North American Industrial Classification (NAICS) Codes. Write out the instructions in a yaml file in the [flowbysectormethods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectormethods) folder. See the [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbysectormethods/README.md) for configuration information of the yaml.
-    * Data in a FlowByActivity dataset are converted to NAICS based on the values in the 'FlowName' column. There are two options for identifying which 'FlowNames' to allocate in an activity set in the method yaml. The first method is to manually list out the FlowNames. The second option is to create a csv with FlowNames and the activity set they belong to, saving the csv in the [flowbysectoractivitysets](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectoractivitysets) folder. The scripts to generate the flowbysectoractivitysets are written in the [Scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowBySector_Activity_Sets) folder. 
+    * Data in a FlowByActivity dataset are converted to NAICS based on the values in the 'FlowName' column. There are two options for identifying which 'FlowNames' to allocate in an activity set in the method yaml. The first method is to manually list out the FlowNames in the flowbysectormethods yaml. The second option is to create a csv with FlowNames and the activity set they belong to, saving the csv in the [flowbysectoractivitysets](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectoractivitysets) folder. The scripts to generate the flowbysectoractivitysets are written in the [Scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowBySector_Activity_Sets) folder. 
 
-1. (Optional): [flowsa/datasource.py](https://github.com/USEPA/flowsa/tree/master/flowsa) \
-Functions written specifically for the datasource to help allocate data to NAICS
+1. Add any functions required to help allocate a FlowByActivity dataset to NAICS in the same py [file](https://github.com/USEPA/flowsa/tree/master/flowsa) used to generate the FlowByActivity. These functions are optional, dependent on the data source.
 
-1. [flowsa/flowbyfunctions.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyfunctions.py)
-Houses the script that calls on the information in files (1-4) to create the FlowBySector dataframe \
-User will need to update the imports to include functions from file (4), if exists
+1. Generate the FlowBySector dataset by running [flowbyfunctions.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyfunctions.py), the script that calls on the information and functions specified in the flowbysectormethods yaml. \
+    * User must update the import statements to include functions from the .py, if exists
 
-## Internal Data Files
-
-### Method Files
-1. [Flow By Activity Methods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) Specific instructions on where to get the data (i.e. webpage)
-1. [Flow By Sector Methods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectormethods)
-
-### Mapping Files
-1. [Activity to Sector Mapping](https://github.com/USEPA/flowsa/tree/master/flowsa/data/activitytosectormapping) are csvs created by a user to map each activity name in a FlowByActivity to NAICS 2012 codes. These mapping files are only necessary for datasets that are not already NAICS based. It must be specified if the activities are NAICS-like in the [Source Catalog](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml). Each mapping file is created with a .py file in the [Scripts](https://github.com/USEPA/flowsa/tree/master/scripts) folder. 
-
-### Activity Sets
-1. [Flow By Sector Activity Sets](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbysectoractivitysets)
-
-### External Data
-1. [External Data](https://github.com/USEPA/flowsa/tree/master/flowsa/data/external_data)
 
 ## NAICS Crosswalk
 Included in the package is a [NAICS Crosswalk](https://github.com/USEPA/flowsa/blob/master/flowsa/data/NAICS_Crosswalk.csv), which maps NAICS across years for 2002, 2007, 2012, and 2017. All FlowBySector dataframes are mapped to NAICS 2012 Codes. The basis of the crosswalk comes from [USEEIO's mapping](https://github.com/USEPA/useeior/blob/master/inst/extdata/Crosswalk_MasterCrosswalk.csv), which includes mapping NAICS to BEA codes. 
