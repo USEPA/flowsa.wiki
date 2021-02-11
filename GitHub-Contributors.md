@@ -6,21 +6,20 @@ Datasets from flowsa are saved as parquets in one of two formats, either as a [F
 
 ### Creating a FlowByActivity Dataset
 
-Creating a FlowByActivity dataset requires three files, where “datasource” is the name of your dataset.
+1. Write "instructions" for how to find the original data source being imported (i.e. a webpage). Write out the instructions in a .yaml file in the [flowbyactivitymethods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) folder. See the [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/README.md) for configuration information of the .yaml.
 
-1. [flowsa/data/flowbyactivitymethods/datasource.yaml](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) \
-Specific instructions on where to get the data (i.e. webpage)
+1. Write any functions needed to help pull, parse, and format the data in a single [script](https://github.com/USEPA/flowsa/tree/master/flowsa) with the same SourceName as that used in the flowbyactivitymethods yaml. Any functions written in this script should be called on in the method yaml. Each function name should be unique, not only in the script for the SourceName, but unique to the entire package.
 
-1. [flowsa/datasource.py](https://github.com/USEPA/flowsa/tree/master/flowsa) \
-Functions written specifically for the datasource to help pull, parse, and format the data
+1. Generate the FlowByActivity datset by running [flowbyactivity.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyactivity.py). This file houses the script that calls on the information in the flowbyactivitymethods yaml (1) and the functions specific to a data source (2).
+    * Prior to running flowbyactivity.py, update the imports statements at the beginning of the file to include functions from newly created file (2).
+1. Update the [source catalog yaml](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml) with the information specific to the dataset. 
+ 
+#### When developing a FlowByActivity Dataset, keep in mind:
+1. Maintain a consistent naming schema across all files (such as "USGS_NWIS_WU")
 
-1. [flowsa/flowbyactivity.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyactivity.py) \
-Houses the script that calls on the information in files (1) and (2) to create the FlowByActivity dataframe \
-User will need to update the imports to include functions from newly created file (2)
-<br />
-After creating a new FlowByActivity dataframe, users should update
-
-1. [flowsa/data/source_catalog.yaml](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml) 
+#### Exceptions to the traditional mode of creating a FlowByActivity
+Within the package, there are cases where a csv of a data source is directly loaded into flowsa and stored in an [External Data](https://github.com/USEPA/flowsa/tree/master/flowsa/data/external_data) folder. These exceptions occur when data has already been scraped and parsed for a different project. As the data is saved in flowsa and not imported from an external source, like a website, rather than running FlowByActivity.py, a separate script is written in the [scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowByActivity_Datasets) folder. 
+* An example of creating a FlowByActivity dataset using an individual script is the [2014 Generator-Based Characterization of Commercial Sector Disposal and Diversion in California](https://github.com/USEPA/flowsa/blob/master/scripts/FlowByActivity_Datasets/write_FBA_California_Commercial_bySector.py).
 
 ### Creating a FlowBySector Dataset
 
