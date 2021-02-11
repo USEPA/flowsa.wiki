@@ -5,6 +5,7 @@
 [Install & Run](Install-&-Run) \
 [GitHub Contributors](GitHub-Contributors)  \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a FlowByActivity Dataset](GitHub-Contributors#creating-a-flowbyactivity-dataset) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Creating a FlowByActivity Crosswalk](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#creating-a-flowbyactivity-crosswalk) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a FlowBySector Dataset](GitHub-Contributors#creating-a-flowbysector-dataset) \
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
 [Example Code](Example-Code) \
