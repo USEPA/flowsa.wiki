@@ -35,7 +35,7 @@ A crosswalk linking a FlowByActivity's unique FlowNames to NAICS is required for
 
 1. Add any functions required to help allocate a FlowByActivity dataset to NAICS in the same py [file](https://github.com/USEPA/flowsa/tree/master/flowsa) used to generate the FlowByActivity. These functions are optional, dependent on the data source.
 
-1. Generate the FlowBySector dataset by running [flowbyfunctions.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyfunctions.py), the script that calls on the information and functions specified in the flowbysectormethods yaml. \
+1. Generate the FlowBySector dataset by running [flowbyfunctions.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyfunctions.py), the script that calls on the information and functions specified in the flowbysectormethods yaml. 
     * User must update the import statements to include functions from the .py, if exists
 
 
