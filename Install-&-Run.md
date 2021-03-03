@@ -1,5 +1,5 @@
 # Prerequisites
-1. Python 3.6.5 or greater, 64-bit version - https://www.python.org/downloads/
+1. Python 3.7 or greater, 64-bit version - https://www.python.org/downloads/
 1. The latest version of pip. Included as a default option with Python installation.
 
 
