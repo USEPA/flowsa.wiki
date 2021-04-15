@@ -12,3 +12,4 @@
 [Example Code](Example-Code) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Reading Parquet Files](https://github.com/USEPA/flowsa/wiki/Example-Code#reading-parquet-files) \
 [LCA Tool Ecosystem](https://github.com/USEPA/flowsa/wiki/LCA-Tool-Ecosystem)
+[People](https://github.com/USEPA/flowsa/wiki/People)
