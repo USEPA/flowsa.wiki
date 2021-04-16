@@ -13,4 +13,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Reading Parquet Files](https://github.com/USEPA/flowsa/wiki/Example-Code#reading-parquet-files) \
 [LCA Tool Ecosystem](https://github.com/USEPA/flowsa/wiki/LCA-Tool-Ecosystem) \
 [People](https://github.com/USEPA/flowsa/wiki/People) \
-[How to Cite Flow-By-Sector Datasets](https://github.com/USEPA/flowsa/wiki/How-to-Cite-Flow-By-Sector-Datasets)
+[Suggested Citations](https://github.com/USEPA/flowsa/wiki/Suggested-Citations)
