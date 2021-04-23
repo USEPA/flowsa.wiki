@@ -10,6 +10,8 @@ Example to save as a csv:
 `import pandas` \
 `# load the parquet` \
 `df = pd.read_parquet(file_name)` \
+`# maintain leading 0s in location col` \
+`df.Location = df.Location.apply('="{}"'.format)` \
 `# save output to csv with a user defined output_path`\
 `df.to_csv(output_path + '_' + file_name + ".csv", index=False)` 
 
