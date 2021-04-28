@@ -34,7 +34,7 @@ A crosswalk linking a Flow-By-Activity's unique FlowNames to NAICS is required f
 1. Generate the Flow-By-Sector dataset by running [flowbyfunctions.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyfunctions.py), the script that calls on the information and functions specified in the flowbysectormethods yaml. 
     * User must update the import statements to include functions from the .py, if exists
 
-### Flow-By-Sector and Flow-By-Activity Naming Convention
+### Flow-By-Activity and Flow-By-Sector Naming Convention
 See explanation [here](https://github.com/USEPA/esupy/wiki/File-Naming-Structure).
 
 ## NAICS Crosswalk
