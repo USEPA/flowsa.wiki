@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](GitHub-Contributors#creating-a-flow-by-activity-dataset) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Crosswalk](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#creating-a-flow-by-activity-crosswalk) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Sector Dataset](GitHub-Contributors#creating-a-flow-by-sector-dataset) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Flow-By-Activity and Flow-By-Sector Naming Convention](GitHub-Contributors#flow-by-activity-and-flow-by-sector-naming-convention) \
+&nbsp;&nbsp;&nbsp;&nbsp;[FBA and FBS Naming Convention](GitHub-Contributors#flow-by-activity-and-flow-by-sector-naming-convention) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Troubeshooting](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#troubleshooting) \
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
 [Example Code](Example-Code) \
