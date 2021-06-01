@@ -27,6 +27,10 @@ Flow-By-Activity datasets that require an API key:
 1. [USDA_CoA_Livestock](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/USDA_CoA_Livestock.yaml)
 1. [USDA_IWMS](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/USDA_IWMS.yaml)
 
+To create an API key for:
+1. Census_API_KEY.txt go [here](https://quickstats.nass.usda.gov/api)
+2. USDA_Quickstats_API_KEY.txt go [here](https://www.census.gov/data/developers/updates/new-discovery-tool.html)
+
 ### Creating a Flow-By-Activity Crosswalk
 A crosswalk linking a Flow-By-Activity's unique FlowNames to NAICS is required for each Flow-By-Activity.
 
