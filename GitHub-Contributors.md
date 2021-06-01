@@ -18,7 +18,7 @@ Datasets from flowsa are saved as parquets in one of two formats, either as a [F
 1. Maintain a consistent naming schema across all files (such as "USGS_NWIS_WU")
 
 #### API Keys
-To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved as a .txt in a user's local directory ([how to find local directory](https://github.com/USEPA/flowsa/wiki/Data-Storage#local-storage)), within a folder labeled "API_Keys". The .txt requires a set name in the form of the host name and '_API_KEY.txt' like 'BEA_API_KEY.txt'. The function for how the API key is loaded is located [here](https://github.com/USEPA/flowsa/blob/master/flowsa/common.py#L96).
+To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved as a .txt in a user's local directory ([how to find local directory](https://github.com/USEPA/flowsa/wiki/Data-Storage#local-storage)), within a folder labeled "API_Keys". The .txt requires a set name in the form of the host name and '_API_KEY.txt' like 'Census_API_KEY.txt'. The function for how the API key is loaded is located [here](https://github.com/USEPA/flowsa/blob/master/flowsa/common.py#L96).
 Flow-By-Activity datasets that require an API key:
 1. [Census_CBP](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/Census_CBP.yaml)
 1. [Census_PEP_Population](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/Census_PEP_Population.yaml)
