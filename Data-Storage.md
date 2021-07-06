@@ -4,11 +4,13 @@ As a developer, all FlowByActivity and FlowBySector [files](https://github.com/U
 `appdirs.user_data_dir()`
 
 ## Troubleshooting
-Ensure you have 4 folders within your local directory:
+Ensure you have 6 folders within your local directory:
+1. flowsa/API_Keys
+1. flowsa/Bibliography
 1. flowsa/FlowByActivity
 1. flowsa/FlowBySector
-1. flowsa/API_Keys
 1. flowsa/FlowBySectorMethodAnalysis
+1. flowsa/Log
 
 # Remote Storage
 Final FlowByActivity and FlowBySector output files for each version of flowsa are stored on [Data Commons](https://edap-ord-data-commons.s3.amazonaws.com/index.html?prefix=flowsa/), an Amazon AWS s3 server. Data files are stored in parquet format, as this file type is smaller and faster to read than traditional file types, such as a csv. Please refer to this [example](https://github.com/USEPA/flowsa/wiki/Example-Code#reading-parquet-files) on how to read a parquet and convert to a csv.
