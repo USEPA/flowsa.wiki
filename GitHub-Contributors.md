@@ -58,3 +58,10 @@ The NAICS crosswalk contains some 7-digit NAICS 2012 Codes, which are not offici
 If you encounter the error "pkgresoures.DistributionNotFound: The 'flowsa' distribution was not found and is required by the application":
 1. In the command line, change directory to parent directory for github projects
 1. Run: pip install -e flowsa
+
+If you are coding as a developer and get errors importing functions from fedelemflowlist, esupy, or StEWI, install editable packages
+1. In the command line, change directory to parent directory for github projects
+1. Run: pip install -e Federal-LCA-Commons-Elementary-Flow-List
+1. Run: pip install -e esupy
+1. Run: pip install -e standardizedinventories
+
