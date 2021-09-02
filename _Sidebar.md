@@ -4,12 +4,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Example Usage](https://github.com/USEPA/flowsa/wiki#how-flowsa-data-outputs-are-used) \
 [Install & Run](Install-&-Run) \
 [Using FLOWSA as a Developer](Using-FLOWSA-as-a-Developer)  \
-&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](GitHub-Contributors#creating-a-flow-by-activity-dataset) \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[API Keys](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#api-keys) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Crosswalk](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#creating-a-flow-by-activity-crosswalk) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Sector Dataset](GitHub-Contributors#creating-a-flow-by-sector-dataset) \
-&nbsp;&nbsp;&nbsp;&nbsp;[FBA and FBS Naming Convention](GitHub-Contributors#flow-by-activity-and-flow-by-sector-naming-convention) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#troubleshooting) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](Using-FLOWSA-as-a-Developer#creating-a-flow-by-activity-dataset) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[API Keys](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA-as-a-Developer#api-keys) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Crosswalk](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA-as-a-Developer#creating-a-flow-by-activity-crosswalk) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Sector Dataset](Using-FLOWSA-as-a-Developer#creating-a-flow-by-sector-dataset) \
+&nbsp;&nbsp;&nbsp;&nbsp;[FBA and FBS Naming Convention](Using-FLOWSA-as-a-Developer#flow-by-activity-and-flow-by-sector-naming-convention) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA-as-a-Developer#troubleshooting) \
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
 [Example Code](Example-Code) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Reading Parquet Files](https://github.com/USEPA/flowsa/wiki/Example-Code#reading-parquet-files) \
