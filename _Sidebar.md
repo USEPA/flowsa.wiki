@@ -3,7 +3,7 @@
 [Objectives](https://github.com/USEPA/flowsa/wiki#objectives) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Example Usage](https://github.com/USEPA/flowsa/wiki#how-flowsa-data-outputs-are-used) \
 [Install & Run](Install-&-Run) \
-[GitHub Contributors](GitHub-Contributors)  \
+[Using FLOWSA as a Developer](Using FLOWSA as a Developer)  \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](GitHub-Contributors#creating-a-flow-by-activity-dataset) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[API Keys](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#api-keys) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Crosswalk](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors#creating-a-flow-by-activity-crosswalk) \
