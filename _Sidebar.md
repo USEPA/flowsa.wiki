@@ -1,7 +1,7 @@
 # [Wiki Home](Home)
 
 [Objectives](https://github.com/USEPA/flowsa/wiki#objectives) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Example Useage](https://github.com/USEPA/flowsa/wiki#how-flowsa-data-outputs-are-used) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Example Usage](https://github.com/USEPA/flowsa/wiki#how-flowsa-data-outputs-are-used) \
 [Install & Run](Install-&-Run) \
 [GitHub Contributors](GitHub-Contributors)  \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](GitHub-Contributors#creating-a-flow-by-activity-dataset) \
