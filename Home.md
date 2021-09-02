@@ -7,5 +7,12 @@ flowsa has two objectives:
     * FlowBySector example: The main data source for creating a ["Water" FlowBySector](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbysectormethods/Water_national_2015_m1.yaml) table is the [USGS](https://waterdata.usgs.gov/nwis), which publishes national water withdrawal information for nine broad categories. One of these categories is "Irrigation Crop", which can only be [mapped](https://github.com/USEPA/flowsa/blob/master/flowsa/data/activitytosectormapping/Crosswalk_USGS_NWIS_WU_toNAICS.csv) to 3-digit NAICS ('111' and '112'). To reach the objective of mapping water withdrawal information to 6-digit NAICS, additional FlowByActivity datasets are called on for allocation purposes. In the case of "Irrigation Crop", acreage by crop type and water application rates (gal/acre) by crop type are multiplied to calculate water use by crop type at the 6-digit NAICS. A ratio is calculated for the quantity of water used by a crop out of the total water use calculated using the USDA datasets. This ratio is then multiplied by the USGS water withdrawal information for "Irrigation Crop", allocating the 3-digit NAICS to 6-digits.
       * Acreage information is published in the US Department of Agriculture (USDA) Census of Agriculture (CoA) and water application rates are published in the USDA Irrigation and Water Management Survey (IWMS).
 
+# Output Files
+1. Flow-By-Activity parquets
+1. Flow-By-Sector parquets
+1. Metadata JSON
+1. General Log
+1. Validation Log 
+
 # Examples of flowsa output data use
 1. FlowBySector datasets are used in the [USEEIO](https://github.com/USEPA/useeior) modeling efforts, where the NAICS are mapped to BEA sector codes and transformed into satellite tables for the purposes of environmentally-extended input-output modeling. 
