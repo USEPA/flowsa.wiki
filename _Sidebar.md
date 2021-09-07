@@ -4,6 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[FLOWSA Output](https://github.com/USEPA/flowsa/wiki#Output-Files) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Example Usage](https://github.com/USEPA/flowsa/wiki#how-flowsa-data-outputs-are-used) \
 [Install & Run](Install-&-Run) \
+[Install for Developers](Install-for-Developers)
 [Using FLOWSA as a Developer](Using-FLOWSA-as-a-Developer)  \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](Using-FLOWSA-as-a-Developer#creating-a-flow-by-activity-dataset) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[API Keys](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA-as-a-Developer#api-keys) \
