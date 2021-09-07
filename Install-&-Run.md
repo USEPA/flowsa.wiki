@@ -5,7 +5,9 @@
 
 # Installation of python module
 From command line, run:
-> pip install git+https://github.com/USEPA/flowsa
+> pip install git+https://github.com/USEPA/flowsa@v0.2.1#egg=flowsa
+
+where you can replace 'v0.2.1' with the version you wish to use under [Releases](https://github.com/USEPA/flowsa/releases).
 
 You can test the installation by opening a Python console and entering
 > import flowsa
