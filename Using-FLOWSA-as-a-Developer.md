@@ -1,5 +1,7 @@
 # Contributing to flowsa
 flowsa contributions are managed through a standard GitHub process, by [forking](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) this repository, making changes, and creating a pull request in the main repository for an administrator review.
+
+Please use separate commits for different functional changes to allow for git cherry-pick.
  
 ## Description of flowsa Outputs
 Datasets from flowsa are saved as parquets in one of two formats, either as a [Flow-By-Activity](https://github.com/USEPA/flowsa#flowbyactivity-datasets) or a [Flow-By-Sector](https://github.com/USEPA/flowsa#flowbysector-datasets). Follow the respective links for a list of available datasets.
