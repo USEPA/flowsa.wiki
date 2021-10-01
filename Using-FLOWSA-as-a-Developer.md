@@ -15,8 +15,17 @@ Datasets from flowsa are saved as parquets in one of two formats, either as a [F
 1. Generate the Flow-By-Activity datset by running [flowbyactivity.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyactivity.py). This file houses the script that calls on the information in the flowbyactivitymethods yaml (1) and the functions specific to a data source (2).
 1. Update the [source catalog yaml](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml) with the information specific to the dataset. 
  
-#### When developing a Flow-By-Activity Dataset, keep in mind:
-1. Maintain a consistent naming schema across all files (such as "USGS_NWIS_WU")
+#### FlowByActivity Naming Convention
+Source dataset names are consistent across (1) the FlowByActivity dataset 'SourceName' columns, (2) the parquet file names,
+(3) the Crosswalk file names, and (4) the Source Catalog information. Source names are comprised of two or three components.
+The first part of the name is the agency that published the data. The second component is the name or acronym
+of the published dataset. The third piece of the naming schema, if it exists, is the topic of data parsed from the 
+original dataset. Of the four FlowByActivity datasets imported from the U.S. Department of Agriculture (USDA), three are
+data pulled from the same dataset, the Census of Agriculture (CoA). To make data easier to find, the CoA data is separated 
+by topic (Cropland, Livestock, Product Market Value). As the FlowByActivity datasets are grouped by topic, some of the 
+parquets contain multiple class types, meaning the Class type should be specified when calling on the data. The
+USDA_CoA_Cropland dataframe includes acreage information for crops (Class = Land) and the number of farms that grow a
+particular crop (Class = Other). 
 
 #### API Keys
 To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved as a .txt in a user's local directory ([how to find local directory](https://github.com/USEPA/flowsa/wiki/Data-Storage#local-storage)), within a folder labeled "API_Keys". The .txt requires a set name in the form of the host name and '_API_KEY.txt' like 'Census_API_KEY.txt'. The function for how the API key is loaded is located [here](https://github.com/USEPA/flowsa/blob/master/flowsa/common.py#L96).
