@@ -6,6 +6,17 @@ Please use separate commits for different functional changes to allow for git ch
 ## Description of flowsa Outputs
 Datasets from flowsa are saved as parquets in one of two formats, either as a [Flow-By-Activity](https://github.com/USEPA/flowsa#flowbyactivity-datasets) or a [Flow-By-Sector](https://github.com/USEPA/flowsa#flowbysector-datasets). Follow the respective links for a list of available datasets.
 
+### Terms
+
+_flows_: represent the physical movement of material, energy, entities or money as input or output to or between activities.
+The terms __flows__ comes from life cycle assessment (ISO 14044).
+
+_sectors_: generally these are economic sectors generating economic activity, but are extended
+here to include households and institutional end users. Using the BEA definitions in input-output
+tables, these can be either _industries_ or _commodities_.
+
+_attribution_: The sectors through which activity uses, produces or receives the flows (input or output).
+
 ### Creating a Flow-By-Activity Dataset
 
 1. Write "instructions" for how to find the original data source being imported (i.e. a webpage). Write the instructions in a yaml file in the [flowbyactivitymethods](https://github.com/USEPA/flowsa/tree/master/flowsa/data/flowbyactivitymethods) folder. See the [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/README.md) for configuration information of the yaml.
