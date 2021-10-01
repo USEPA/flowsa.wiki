@@ -37,6 +37,21 @@ USGS_MYB_SodaAsh | | | | | 2010, 2011, 2012, 2013, 2014, 2015, 2015, 2016, 2017 
 USGS_NWIS_WU | [US Geological Survey Water Use in the US](https://www.usgs.gov/mission-areas/water-resources/science/water-use-united-states?qt-science_center_objects=0#qt-science_center_objects) | Water | County | Annual national level water use by various activities | 2010, 2015 |
 USGS_WU_Coef | USDA Water Use Coefficients | Water | National | | 2005 |
 
+## Flow Classes
+
+Class | Description | FlowBySector Reference Unit | [Flow Types](./formatspecs/FlowBySector.md) |
+--- | --- | --- | --- |
+Chemicals | Chemicals and groups of chemicals as defined in the [Federal Elementary Flow List](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List) | kg | Modeled as ELEMENTARY_FLOWS produced by sectors |
+Employment | Jobs | p | Modeled as ELEMENTARY_FLOWS produced by sectors |
+Energy | Energy consumption, transfer as electricity or waste heat  | MJ | All types |
+Geological | Mineral and metal use | kg | All types |
+Land | Land area occupied | m2 | Modeled as ELEMENTARY_FLOWS consumed by sectors |
+Money | Purchases | USDyear* | Modeled as TECHNOSPHERE_FLOWS with producing and consuming sectors | 
+Water | Water use and release data, including wastewater | kg | All types |
+Other | Misc flows used for supporting data | _varies_ | All types |
+
+*USD unit value varies by year and is reported like 'USD2012'
+
 
 # Flow-By-Sector
 Environmental data attributed to North American Industrial Classification (NAICS) Codes, formatted into standard 
