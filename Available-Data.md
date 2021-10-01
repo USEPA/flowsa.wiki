@@ -1,4 +1,4 @@
-# Flow-By-Activity
+# Flow-By-Activity Datasets
 Source data are imported and formatted into FlowByActivity datasets. The source data are only modified to meet column 
 formatting criteria, meaning units are not standardized across "Class" types.
  
@@ -38,7 +38,6 @@ USGS_NWIS_WU | [US Geological Survey Water Use in the US](https://www.usgs.gov/m
 USGS_WU_Coef | USDA Water Use Coefficients | Water | National | | 2005 |
 
 ## Flow Classes
-
 Class | Description | FlowBySector Reference Unit | [Flow Types](./formatspecs/FlowBySector.md) |
 --- | --- | --- | --- |
 Chemicals | Chemicals and groups of chemicals as defined in the [Federal Elementary Flow List](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List) | kg | Modeled as ELEMENTARY_FLOWS produced by sectors |
@@ -53,7 +52,7 @@ Other | Misc flows used for supporting data | _varies_ | All types |
 *USD unit value varies by year and is reported like 'USD2012'
 
 
-# Flow-By-Sector
+# Flow-By-Sector Datasets
 Environmental data attributed to North American Industrial Classification (NAICS) Codes, formatted into standard 
 FlowBySector datasets. 
  
