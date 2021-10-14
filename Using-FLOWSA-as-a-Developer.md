@@ -76,6 +76,8 @@ Included in the package is a [NAICS Crosswalk](https://github.com/USEPA/flowsa/b
 
 The NAICS crosswalk contains some 7-digit NAICS 2012 Codes, which are not official [US Census Codes](https://www.census.gov/cgi-bin/sssd/naics/naicsrch). These 7-digit codes are used temporarily to help link datasets when available data is only a component of a 6-digt NAICS (such as the [USDA Irrigation and Water Management Survey](https://github.com/USEPA/flowsa/blob/master/flowsa/data/activitytosectormapping/Crosswalk_USDA_ERS_FIWS_toNAICS.csv) and the [USDA Census of Agriculture](https://github.com/USEPA/flowsa/blob/master/flowsa/data/activitytosectormapping/Crosswalk_USDA_CoA_Cropland_toNAICS.csv)). The 7-digit codes are aggregated to official 6-digit codes. 
 
+If you create any of your own NAICS codes, the NAICS crosswalk must be recreated by running the function [`update_naics_crosswalk`](https://github.com/USEPA/flowsa/blob/master/scripts/write_NAICS_from_useeior.py#L136).
+
 ## Troubleshooting
 If you encounter the error "pkgresoures.DistributionNotFound: The 'flowsa' distribution was not found and is required by the application":
 1. In the command line, change directory to parent directory for github projects
