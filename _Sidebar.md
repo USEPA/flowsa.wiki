@@ -2,7 +2,7 @@
 
 [Objectives](https://github.com/USEPA/flowsa/wiki#objectives) \
 &nbsp;&nbsp;&nbsp;&nbsp;[FLOWSA Output](https://github.com/USEPA/flowsa/wiki#Output-Files) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Example Usage](https://github.com/USEPA/flowsa/wiki#how-flowsa-data-outputs-are-used) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Example Usage](https://github.com/USEPA/flowsa/wiki#examples-of-flowsa-output-data-use) \
 [Install & Run](Install-&-Run) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Example Code](https://github.com/USEPA/flowsa/wiki/Install-&-Run#example-code) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Reading Parquet Files](https://github.com/USEPA/flowsa/wiki/Install-&-Run#reading-parquet-files) \
