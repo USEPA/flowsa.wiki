@@ -14,6 +14,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Sector Dataset](Using-FLOWSA#creating-a-flow-by-sector-dataset) \
 &nbsp;&nbsp;&nbsp;&nbsp;[FBA and FBS Naming Convention](Using-FLOWSA#flow-by-activity-and-flow-by-sector-naming-convention) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#troubleshooting) \
+[Contributing](https://github.com/USEPA/flowsa/wiki/Contributing) \
 [Available Data](https://github.com/USEPA/flowsa/wiki/Available-Data) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Flow-By-Activity Datasets](https://github.com/USEPA/flowsa/wiki/Available-Data#flow-by-activity-datasets) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Flow Classes](https://github.com/USEPA/flowsa/wiki/Available-Data#flow-classes) \
