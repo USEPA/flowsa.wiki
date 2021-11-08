@@ -1,4 +1,4 @@
-# Description of flowsa Outputs
+# Description of FLOWSA Outputs
 Datasets from flowsa are saved as parquets in one of two formats, either as a [Flow-By-Activity](https://github.com/USEPA/flowsa#flowbyactivity-datasets) or a [Flow-By-Sector](https://github.com/USEPA/flowsa#flowbysector-datasets). Follow the respective links for a list of available datasets.
 
 # Terms
