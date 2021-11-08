@@ -28,7 +28,7 @@ To create an API key for:
 2. USDA_Quickstats_API_KEY.txt go [here](https://quickstats.nass.usda.gov/api)
 
 
-## Troubleshooting
+# Troubleshooting
 If you encounter the error "pkgresoures.DistributionNotFound: The 'flowsa' distribution was not found and is required by the application":
 1. In the command line, change directory to parent directory for github projects
 1. Run: pip install -e flowsa
