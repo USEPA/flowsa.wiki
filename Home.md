@@ -14,5 +14,5 @@ flowsa has two objectives:
 1. General Log
 1. Validation Log 
 
-# Examples of flowsa output data use
+# Projects Using FLOWSA Output
 1. FlowBySector datasets are used in the [USEEIO](https://github.com/USEPA/useeior) modeling efforts, where the NAICS are mapped to BEA sector codes and transformed into satellite tables for the purposes of environmentally-extended input-output modeling. 
