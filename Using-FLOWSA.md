@@ -27,6 +27,12 @@ To create an API key for:
 1. Census_API_KEY.txt go [here](https://www.census.gov/data/developers/updates/new-discovery-tool.html)
 2. USDA_Quickstats_API_KEY.txt go [here](https://quickstats.nass.usda.gov/api)
 
+# Output Files
+1. Flow-By-Activity parquets
+1. Flow-By-Sector parquets
+1. Metadata JSON
+1. General Log
+1. Validation Log 
 
 # Troubleshooting
 If you encounter the error "pkgresoures.DistributionNotFound: The 'flowsa' distribution was not found and is required by the application":
