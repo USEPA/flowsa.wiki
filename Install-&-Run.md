@@ -5,17 +5,16 @@
 
 # Installation of python module
 From command line, run:
-> pip install git+https://github.com/USEPA/flowsa@v0.3.2#egg=flowsa
+> pip install git+https://github.com/USEPA/flowsa#egg=flowsa
 
-where you can replace 'v0.3.2' with the version you wish to use under [Releases](https://github.com/USEPA/flowsa/releases).
+Or to install a specific version, run
+> pip install git+https://github.com/USEPA/flowsa.git@vX.X.X#egg=flowsa
+where 'vX.X.X' is the version you wish to use under [Releases](https://github.com/USEPA/flowsa/releases).
 
 You can test the installation by opening a Python console and entering
 > import flowsa
 
-If using PyCharm, first go to: 
-> Tools > "Python or Debug Console"
-
-rather than using the default command terminal, otherwise you'll encounter `import: command not found`. If no error is returned, the libraries are installed.
+If no error is returned, the libraries are installed.
 
 # Example Code
 Example code is found in the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder.
