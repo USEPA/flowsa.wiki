@@ -6,6 +6,7 @@
 [Install & Run](Install-&-Run) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Example Code](https://github.com/USEPA/flowsa/wiki/Install-&-Run#example-code) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Reading Parquet Files](https://github.com/USEPA/flowsa/wiki/Install-&-Run#reading-parquet-files) \
+&nbsp;&nbsp;&nbsp;&nbsp;[FLOWSA Development in PyCharm](https://github.com/USEPA/flowsa/wiki/Install-&-Run#flowsa-development-in-pycharm) \
 [Using FLOWSA](Using-FLOWSA)  \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](Using-FLOWSA#creating-a-flow-by-activity-dataset) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[API Keys](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#api-keys) \
