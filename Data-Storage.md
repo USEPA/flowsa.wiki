@@ -4,8 +4,7 @@ As a developer, all Flow-By-Activity and Flow-By-Sector [files](https://github.c
 `appdirs.user_data_dir()`
 
 ## Troubleshooting
-Ensure you have 6 folders within your local directory:
-1. flowsa/API_Keys
+Ensure you have 5 folders within your local directory:
 1. flowsa/Bibliography
 1. flowsa/FlowByActivity
 1. flowsa/FlowBySector
