@@ -14,7 +14,8 @@ _attribution_: The sectors through which activity uses, produces or receives the
 
 
 # API Keys
-To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved as a .txt in a user's local directory ([how to find local directory](https://github.com/USEPA/flowsa/wiki/Data-Storage#local-storage)), within a folder labeled "API_Keys". The .txt requires a set name in the form of the host name and '_API_KEY.txt' like 'Census_API_KEY.txt'. The function for how the API key is loaded is located [here](https://github.com/USEPA/flowsa/blob/master/flowsa/common.py#L96).
+To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved within a manually created '.env' file labeled 'API_Keys.env' and stored in FLOWSA'S [modulepath](https://github.com/USEPA/flowsa/blob/3459d78ac4b70f21e97bd921b63d2edcf5ac2ec9/flowsa/settings.py#L9). See the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder for the setup of the ".env" file. All ".env" files are added to ["gitignore"](https://github.com/USEPA/flowsa/blob/master/.gitignore) and should never be uploaded to GitHub.
+
 Flow-By-Activity datasets that require an API key:
 1. [Census_CBP](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/Census_CBP.yaml)
 1. [Census_PEP_Population](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/Census_PEP_Population.yaml)
@@ -24,8 +25,8 @@ Flow-By-Activity datasets that require an API key:
 1. [USDA_IWMS](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/USDA_IWMS.yaml)
 
 To create an API key for:
-1. Census_API_KEY.txt go [here](https://www.census.gov/data/developers/updates/new-discovery-tool.html)
-2. USDA_Quickstats_API_KEY.txt go [here](https://quickstats.nass.usda.gov/api)
+1. Census go [here](https://www.census.gov/data/developers/updates/new-discovery-tool.html)
+2. USDA_Quickstats go [here](https://quickstats.nass.usda.gov/api)
 
 # Output Files
 1. Flow-By-Activity parquets
