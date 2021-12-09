@@ -14,18 +14,18 @@ This example demonstrates creating the 2017 US Department of Agriculture
    be found
    [here](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/USGS_NWIS_WU.yaml),
    with an explanation of all possible parameters found in the
-   [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/README.md).  
-
-   [[images/usda_coa_cropland_method.png]]
+   [README](https://github.com/USEPA/flowsa/blob/master/flowsa/data/flowbyactivitymethods/README.md).
+  
+   [[images/usda_coa_cropland_method.png|width=1000px]]
 
 2. The first lines of the YAML are used to generate bibliography information.
 
-   [[images/bibliography.png]]
+   [[images/bibliography.png|height=75px]]
 
 3. The next lines indicate if an API key is required and if so, the name of 
    the API key.
 
-   [[images/api_key.png]]
+   [[images/api_key.png|height=40px]]
 
 4. If an API key is required, a user must generate their own API key 
    ([instructions in the wiki](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#api-keys)) 
@@ -40,19 +40,19 @@ This example demonstrates creating the 2017 US Department of Agriculture
    double underscores to indicate that a string function will dynamically 
    replace the variable when the URLs are built, such as "__secLevel__". 
 
-   [[images/url_info.png]]
+   [[images/url_info.png|width=800px]]
 
 6. If there are any variables that need replacement in the URL build 
    ("__secLevel__), the list of strings with which to replace the variable 
    are also listed in the YAML.
 
-   [[images/replacement_params.png]]
+   [[images/replacement_params.png|height=200px]]
 
 7. Although the functions to load, build, and parse Flow-By-Activity 
    datasets are generalized, each FBA requires functions specific to the 
    dataset. These functions are listed in the method yaml.
 
-   [[images/specific_functions.png]]
+   [[images/specific_functions.png|height=75px]]
 
 
 
