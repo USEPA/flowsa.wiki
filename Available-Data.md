@@ -57,11 +57,11 @@ FlowBySector datasets.
  
 Description | Code | Years | Number of methods of sector allocation |
 --- | --- | --- | --- |
-Criteria and hazardous air emissions | CAP_HAP_national |  2017 | 1 |
-Employment | Employment_national | 2017 | 1 |
-Land use | Land_national |  2012 | 1 |
-Water withdrawal | Water_national |  2010, 2015 | 3 |
-Water withdrawal | Water_state |  2015 | 1 |
-Point source releases to water | TRI_DMR_national | 2017 | 1 |
-Commercial RCRA-defined hazardous waste | CRHW_national | 2017 | 1 |
-Point source industrial releases to ground | GRDREL_national | 2017 | 1 | 
+Commercial RCRA-defined hazardous waste | CRHW_national_"year" | 2017 | 1 |
+Criteria and hazardous air emissions | CAP_HAP_national_"year" |  2017 | 1 |
+Employment | Employment_national_"year" | 2017 | 1 |
+Land use | Land_national_"year" |  2012 | 1 |
+Point source industrial releases to ground | GRDREL_national_"year" | 2017 | 1 |
+Point source releases to water | TRI_DMR_national_"year" | 2017 | 1 | 
+Water withdrawal | Water_national_"year" |  2010, 2015 | 3 |
+Water withdrawal | Water_state_"year" |  2015 | 1 |
