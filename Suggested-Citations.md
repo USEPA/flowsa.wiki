@@ -1,7 +1,7 @@
 # Suggested Citations
 
 ## Flowsa (python package)
-Birney, Catherine, Ben Young, Melissa Conner, Jacob Specht, Mo Li, and Wesley Ingwersen. flowsa vX.X.X, 202X. https://github.com/USEPA/flowsa.
+Birney, Catherine, Ben Young, Melissa Conner, Jacob Specht, Mo Li, and Wesley Ingwersen. FLOWSA vX.X.X, 202X. https://github.com/USEPA/flowsa.
 
 ## Flow-By-Sector Datasets
 ### CAP_HAP_National_2017
