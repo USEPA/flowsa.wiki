@@ -18,14 +18,14 @@ formatting criteria, meaning units are not standardized across "Class" types.
  
 Code | Dataset | Class | Geographic Scale | Description | Years |
 ---  | ---     | ---   | ---              | ---         | ---   |
-BEA_GDP_GrossOutput | [Bureau of Economic Analysis GDP Gross Output](https://www.bea.gov/data/industries/gross-output-by-industry) | Money | National | | 2007-2018 |
-BEA_Make_AR |  |  |  | | 2002|
-BEA_Make_Detail_BeforeRedef |Bureau of Economic Analysis Make Before Redefinitions | Money | National | | 2012 |
-BEA_Use_Detail_PRO_BeforeRedef |Bureau of Economic Analysis Use Before Redefinitions | Money | National | | 2012|
-BLM_PLS | [Bureau of Land Management Public Land Statistics](https://www.blm.gov/about/data/public-land-statistics) | Land | National | | 2007, 2011, 2012|
-BLS_QCEW | [Bureau of Labor Statistics Quarterly Census of Employment and Wages](https://www.bls.gov/cew/) | Employment, Money, Other | County | Number of employees per industry |  2002, 2010-2018 |
-Blackhurst_IO | [Input-Output Vector of 2002 Water Withdrawals for the United States](https://pubs.acs.org/doi/abs/10.1021/es903147k?journalCode=esthag) | Water| National |  | 2002 |
-CalRecycle_WasteCharacterization | | | | | 2014|
+BEA_GDP_GrossOutput | [Bureau of Economic Analysis Gross Output by Industry](https://www.bea.gov/data/industries/gross-output-by-industry) | Money | National | Gross output | 2007-2018 |
+BEA_Make_AR | [Bureau of Economic Analysis Make Table After Redefinition](https://www.bea.gov/industry/input-output-accounts-data) | Money | National | Gross output,  producer value, after redefinition| 2002|
+BEA_Make_Detail_BeforeRedef |Bureau of Economic Analysis Make Before Redefinitions | Money | National |Gross output before redefinition, detail level | 2012 |
+BEA_Use_Detail_PRO_BeforeRedef |Bureau of Economic Analysis Use Before Redefinitions | Money | National | Gross output before redefinition, detail level, producer value| 2012|
+BLM_PLS | [Bureau of Land Management Public Land Statistics](https://www.blm.gov/about/data/public-land-statistics) | Land | National | Land resources and information | 2007, 2011, 2012|
+BLS_QCEW | [Bureau of Labor Statistics Quarterly Census of Employment and Wages](https://www.bls.gov/cew/) | Employment, Money, Other | County | Number of employees per industry, Annual payroll per industry, Number of establishments per industry |  2002, 2010-2018 |
+Blackhurst_IO | [Input-Output Vector of 2002 Water Withdrawals for the United States](https://pubs.acs.org/doi/abs/10.1021/es903147k?journalCode=esthag) | Water| National | Input-Output vectors of US water withdrawals | 2002 |
+CalRecycle_WasteCharacterization | [CalRecycle](https://www2.calrecycle.ca.gov/wastecharacterization/study) | Other | California | Disposal-Facility-Based Characterization of Solid Waste in California | 2014|
 Census_CBP | [Census Bureau County Business Patterns](https://www.census.gov/programs-surveys/cbp.html) | Employment, Money, Other | County | Number of employees per industry, Annual payroll per industry, Number of establishments per industry | 2010-2017 |
 Census_PEP_Population | [Census Bureau Population Estimates](https://www.census.gov/programs-surveys/popest.html) | Other | County | Population | 2010, 2013-2017|
 Census_VIP | | | | | 2009-2020|
