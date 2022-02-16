@@ -20,23 +20,23 @@ Code | Dataset | Class | Geographic Scale | Description | Years |
 ---  | ---     | ---   | ---              | ---         | ---   |
 BEA_GDP_GrossOutput | [Bureau of Economic Analysis Gross Output by Industry](https://www.bea.gov/data/industries/gross-output-by-industry) | Money | National | Gross output | 2007-2018 |
 BEA_Make_AR | [Bureau of Economic Analysis Make Table After Redefinition](https://www.bea.gov/industry/input-output-accounts-data) | Money | National | Gross output,  producer value, after redefinition| 2002|
-BEA_Make_Detail_BeforeRedef |Bureau of Economic Analysis Make Before Redefinitions | Money | National |Gross output before redefinition, detail level | 2012 |
-BEA_Use_Detail_PRO_BeforeRedef |Bureau of Economic Analysis Use Before Redefinitions | Money | National | Gross output before redefinition, detail level, producer value| 2012|
+BEA_Make_Detail_BeforeRedef |[Bureau of Economic Analysis Make Before Redefinitions]((https://www.bea.gov/industry/input-output-accounts-data) | Money | National |Gross output before redefinition, detail level | 2012 |
+BEA_Use_Detail_PRO_BeforeRedef |[Bureau of Economic Analysis Use Before Redefinitions]((https://www.bea.gov/industry/input-output-accounts-data) | Money | National | Gross output before redefinition, detail level, producer value| 2012|
 BLM_PLS | [Bureau of Land Management Public Land Statistics](https://www.blm.gov/about/data/public-land-statistics) | Land | National | Land resources and information | 2007, 2011, 2012|
 BLS_QCEW | [Bureau of Labor Statistics Quarterly Census of Employment and Wages](https://www.bls.gov/cew/) | Employment, Money, Other | County | Number of employees per industry, Annual payroll per industry, Number of establishments per industry |  2002, 2010-2018 |
 Blackhurst_IO | [Input-Output Vector of 2002 Water Withdrawals for the United States](https://pubs.acs.org/doi/abs/10.1021/es903147k?journalCode=esthag) | Water| National | Input-Output vectors of US water withdrawals | 2002 |
 CalRecycle_WasteCharacterization | [CalRecycle](https://www2.calrecycle.ca.gov/wastecharacterization/study) | Other | California | Disposal-Facility-Based Characterization of Solid Waste in California | 2014|
 Census_CBP | [Census Bureau County Business Patterns](https://www.census.gov/programs-surveys/cbp.html) | Employment, Money, Other | County | Number of employees per industry, Annual payroll per industry, Number of establishments per industry | 2010-2017 |
 Census_PEP_Population | [Census Bureau Population Estimates](https://www.census.gov/programs-surveys/popest.html) | Other | County | Population | 2010, 2013-2017|
-Census_VIP | | | | | 2009-2020|
-EIA_CBECS_Land | Energy Information Administration Commercial Buildings Energy Consumption Survey |Land | | | 2012 |
+Census_VIP | [Value of Construction Put in Place](https://www.census.gov/construction/c30/c30index.html) | Money | National | Construction Spending | 2009-2020|
+EIA_CBECS_Land | Energy Information Administration Commercial Buildings Energy Consumption Survey | Land | National | Floorspace by building type | 2012 |
 EIA_CBECS_Water| [Energy Information Administration Commercial Buildings Energy Consumption Survey](https://www.eia.gov/consumption/commercial/reports/2012/water/) | Water | Country | Water consumption in large buildings | 2012 |
 EIA_MECS_Energy| [Energy Information Administration Manufacturing Energy Consumption Survey](https://www.eia.gov/consumption/manufacturing/) | Energy, Other | Region | Fuel and nonfuel consumption of energy flows by manufacturing industries | 2010, 2014, 2018 |
-EIA_MECS_Land | Energy Information Administration Manufacturing Energy Consumption Survey | Land | National, Regional | | 2010, 2014, 2018 |
-EIA_MER | Energy Information Administration Monthly Energy Review  | Energy | National | | 2010-2020 |
-EPA_CDDPath | | | | | 2014|
-EPA_EQUATES | | | | | 2002-2017|
-EPA_GHGI | Inventory of U.S. Greenhouse Gas Emissions and Sinks | Chemicals, Energy, Other| National | | 2010-2019 |
+EIA_MECS_Land | [Energy Information Administration Manufacturing Energy Consumption Survey](https://www.eia.gov/consumption/manufacturing/) | Land | National, Regional | Floorspace by building type | 2010, 2014, 2018 |
+EIA_MER | [Energy Information Administration Monthly Energy Review](https://www.eia.gov/totalenergy/data/monthly/)  | Energy | National | Energy consumption and production | 2010-2020 |
+EPA_CDDPath | [Construction and Demolition Debris](https://doi.org/10.23719/1503167) | Other | National |Estimates of amount and disposition of Construction and Demolition materials | 2014 |
+EPA_EQUATES | [Air QUAlity TimE Series Project](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=350038&Lab=NERL)| Chemicals | | Chemical atmospheric concentrations and deposition | 2002-2017|
+EPA_GHGI | [Inventory of U.S. Greenhouse Gas Emissions and Sinks](https://www.epa.gov/ghgemissions/inventory-us-greenhouse-gas-emissions-and-sinks) | Chemicals, Energy, Other| National |  US GHG emissions and sinks by source, economic sector, and greenhouse gas | 2010-2019 |
 EPA_NEI_Nonpoint |[Environmental Protection Agency National Emissions Inventory Nonpoint sources](https://www.epa.gov/air-emissions-inventories/national-emissions-inventory-nei) | Chemicals | County | Air emissions of criteria pollutants, criteria precursors, and hazardous air pollutants | 2008, 2011, 2014, 2017 |
 EPA_NEI_Nonroad |[Environmental Protection Agency National Emissions Inventory Nonroad sources](https://www.epa.gov/air-emissions-inventories/national-emissions-inventory-nei) | Chemicals | County | Air emissions of criteria pollutants, criteria precursors, and hazardous air pollutants | 2008, 2011, 2014, 2017  |
 EPA_NEI_Onroad |[Environmental Protection Agency National Emissions Inventory Onroad sources](https://www.epa.gov/air-emissions-inventories/national-emissions-inventory-nei) | Chemicals | County |  Air emissions of criteria pollutants, criteria precursors, and hazardous air pollutants | 2008, 2011, 2014, 2017 |
