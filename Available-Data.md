@@ -52,13 +52,13 @@ USDA_ACUP_Pesticide | [Chemical Use Survey](https://www.nass.usda.gov/Surveys/Gu
 USDA_CoA_Cropland | [USDA Census of Agriculture](https://www.nass.usda.gov/Publications/AgCensus/2017/index.php#full_report) | Land, Other | County | Crop area by farm size and irrigation status by crop | 2012, 2017|
 USDA_CoA_Cropland_NAICS | [USDA Census of Agriculture](https://www.nass.usda.gov/Publications/AgCensus/2017/index.php#full_report)  | Land | State | Crop area by farm size and irrigation status by NAICS| 2012, 2017 |
 USDA_CoA_Livestock | [USDA Census of Agriculture](https://www.nass.usda.gov/Publications/AgCensus/2017/index.php#full_report) | Other | County | Livestock count by farm size |2012, 2017|
-USDA_ERS_FIWS | USDA Farm Income and Wealth Statistics | Money | National | | 2010-2019 |
-USDA_ERS_MLU | USDA Major Land Use | Land | National | | 2007, 2012 |
+USDA_ERS_FIWS | [USDA Farm Income and Wealth Statistics](https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics/) | Money | National, State | Cash receipts value | 2010-2019 |
+USDA_ERS_MLU | [USDA Major Land Use](https://www.ers.usda.gov/data-products/major-land-uses/#:~:text=The%20Major%20Land%20Uses%20(MLU,with%20the%20Census%20of%20Agriculture) | Land | National | Land use by category | 2007, 2012 |
 USDA_IWMS | [USDA Irrigation and Water Management Survey](https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Farm_and_Ranch_Irrigation/) | Water | State | Water application rate by state and crop | 2013, 2018 |
-USGS_MYB | USGS Mineral Yearbook| | | | 2012-2018 |
+USGS_MYB | [USGS Mineral Yearbook](https://www.usgs.gov/centers/national-minerals-information-center/minerals-yearbook-metals-and-minerals)| Geological| National | Imports, Exports, Production, Consumption | 2012-2018 |
 USGS_NWIS_WU | [US Geological Survey Water Use in the US](https://www.usgs.gov/mission-areas/water-resources/science/water-use-united-states?qt-science_center_objects=0#qt-science_center_objects) | Water | County | Annual national level water use by various activities | 2010, 2015 |
 USGS_SPARROW | [USGS SPARROW MAPPERS](https://www.usgs.gov/mission-areas/water-resources/science/sparrow-mappers) | Chemicals| HUC | Phosphorus and Nitrogen in streams and coastal waters | 2012|
-USGS_WU_Coef | USDA Water Use Coefficients | Water | National | | 2005 |
+USGS_WU_Coef | [USDA Water Use Coefficients](https://pubs.er.usgs.gov/publication/sir20095041) | Water | National | Method for estimating water withdrawals for livestock | 2005 |
 
 # Flow-By-Sector Datasets
 Environmental data attributed to North American Industrial Classification (NAICS) Codes, formatted into standard 
