@@ -30,7 +30,7 @@ A crosswalk linking a Flow-By-Activity's unique FlowNames to NAICS is required f
 1. Generate a csv mapping each activity name in the Flow-By-Activity to NAICS 2012 codes and save in the [activitytosectormapping](https://github.com/USEPA/flowsa/tree/master/flowsa/data/activitytosectormapping) folder. These mapping files are only necessary for datasets that are not already NAICS based. It must be specified if the activities are NAICS-like in the [Source Catalog](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml). 
     * Each mapping file is created with a .py file in the [Scripts](https://github.com/USEPA/flowsa/tree/master/scripts/FlowByActivity_Crosswalks) folder. 
     * The mapping files do not include ratios for how an activity is mapped to a NAICS code in the event there are more than one NAICS related to an activity. Instead, ratios are created through the Flow-By-Sector methodology. 
-1. If you create any of your own NAICS codes outside of the official NAICS, the NAICS crosswalk must be recreated by running the function [`update_naics_crosswalk`](https://github.com/USEPA/flowsa/blob/master/scripts/write_NAICS_from_useeior.py#L136).
+1. If you create any of your own NAICS codes outside of the official NAICS, the NAICS crosswalk must be recreated by running the functions in [writeNAICScrosswalk.py](https://github.com/USEPA/flowsa/blob/master/scripts/writeNAICScrosswalk.py).
 
 # Creating a Flow-By-Sector Dataset
 
