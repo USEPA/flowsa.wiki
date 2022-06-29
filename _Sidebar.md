@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#troubleshooting) \
 [Contributing](https://github.com/USEPA/flowsa/wiki/Contributing) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Dataset](Contributing#creating-a-flow-by-activity-dataset) \
-&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Crosswalk](Contributing#creating-a-flow-by-activity-crosswalk) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Activity Crosswalk](https://github.com/USEPA/flowsa/wiki/Contributing#creating-a-flow-by-activity-crosswalk) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Creating a Flow-By-Sector Dataset](Contributing#creating-a-flow-by-sector-dataset) \
 &nbsp;&nbsp;&nbsp;&nbsp;[FBA and FBS Naming Convention](Contributing#flow-by-activity-and-flow-by-sector-naming-convention) \
 &nbsp;&nbsp;&nbsp;&nbsp;[NAICS Crosswalk](https://github.com/USEPA/flowsa/wiki/Contributing#naics-crosswalk) \
