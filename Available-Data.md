@@ -1,3 +1,5 @@
+Flow-By-Activity and Flow-By-Sector datasets can be accessed without installing and running Python through EPA's [Data Common server](https://edap-ord-data-commons.s3.amazonaws.com/index.html?prefix=flowsa/). It is recommended to download data with the most recent "Last Modified" date and newest version number.  
+
 # Flow Classes
 Class | Description | FlowBySector Reference Unit | [Flow Types](./formatspecs/FlowBySector.md) |
 --- | --- | --- | --- |
