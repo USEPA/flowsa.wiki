@@ -1,4 +1,6 @@
-Flow-By-Activity and Flow-By-Sector datasets can be accessed without installing and running Python through EPA's [Data Common server](https://edap-ord-data-commons.s3.amazonaws.com/index.html?prefix=flowsa/). It is recommended to download data with the most recent "Last Modified" date and newest version number.  
+Flow-By-Activity and Flow-By-Sector datasets can be accessed without running any FLOWSA methods in Python, by instead accessing EPA's [Data Common server](https://edap-ord-data-commons.s3.amazonaws.com/index.html?prefix=flowsa/). It is recommended to download data with the most recent "Last Modified" date and newest version number.
+
+Instructions for reading a parquet file in Python are found [here](https://github.com/USEPA/flowsa/wiki/Install-&-Run#reading-parquet-files) and an explanation of why we save the data as parquet files is found [here](https://github.com/USEPA/flowsa/wiki/Data-Storage#remote-storage).
 
 # Flow Classes
 Class | Description | FlowBySector Reference Unit | [Flow Types](./formatspecs/FlowBySector.md) |
