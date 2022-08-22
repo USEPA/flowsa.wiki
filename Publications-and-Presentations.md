@@ -1,5 +1,3 @@
-# Publications and Presentations
-
 ## Journal Articles
 - Birney, C.; Young, B.; Li, M.; Conner, M.; Specht, J.; Ingwersen, W.W. FLOWSA: A Python Package Attributing Resource Use, Waste, Emissions, and Other Flows to Industries. Appl. Sci. 2022, 12, 5742. https://doi.org/10.3390/app12115742
 
