@@ -23,4 +23,5 @@
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
 [EPA's Life Cycle Assessment (LCA) Tool Ecosystem](https://github.com/USEPA/flowsa/wiki/EPA's-Life-Cycle-Assessment-(LCA)-Tool-Ecosystem) \
 [Suggested Citations for FLOWSA and FBS Data](https://github.com/USEPA/flowsa/wiki/Suggested-Citations) \
+[Publications and Presentations](https://github.com/USEPA/flowsa/wiki/Publications-and-Presentations) \
 [Acknowledgements](https://github.com/USEPA/flowsa/wiki/Acknowledgements)
