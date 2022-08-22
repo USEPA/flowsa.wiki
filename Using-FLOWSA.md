@@ -12,6 +12,8 @@ tables, these can be either _industries_ or _commodities_.
 
 _attribution_: The sectors through which activity uses, produces or receives the flows (input or output).
 
+# Loading external Flow-By-Sector method YAMLs
+Flow-By-Sector method YAMLs and activity sets can be stored and run outside the FLOWSA repository. The files require a specific directory structure, where method YAMLs are stored in a "flowbysectormethods" folder and activity sets are stored in "flowbysectoractivitysets" folder within the same parent folder. See the [HIO](https://github.com/USEPA/HIO/tree/main/flowsa) GitHub repository for an example of how to structure externally saved FBS methods.
 
 # API Keys
 To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved within a manually created '.env' file labeled 'API_Keys.env' and stored in FLOWSA'S [modulepath](https://github.com/USEPA/flowsa/blob/3459d78ac4b70f21e97bd921b63d2edcf5ac2ec9/flowsa/settings.py#L9). See the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder for the setup of the ".env" file. All ".env" files are added to ["gitignore"](https://github.com/USEPA/flowsa/blob/master/.gitignore) and should never be uploaded to GitHub.
