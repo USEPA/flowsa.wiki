@@ -22,5 +22,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Flow-By-Sector Datasets](https://github.com/USEPA/flowsa/wiki/Available-Data#flow-by-sector-datasets) \
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
 [EPA's Life Cycle Assessment (LCA) Tool Ecosystem](https://github.com/USEPA/flowsa/wiki/EPA's-Life-Cycle-Assessment-(LCA)-Tool-Ecosystem) \
-[Suggested Citations for FLOWSA package Flow-By-Sector Datasets](https://github.com/USEPA/flowsa/wiki/Suggested-Citations) \
+[Suggested Citations for FLOWSA and FBS Datasets](https://github.com/USEPA/flowsa/wiki/Suggested-Citations) \
 [Acknowledgements](https://github.com/USEPA/flowsa/wiki/Acknowledgements)
