@@ -8,7 +8,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Reading Parquet Files](https://github.com/USEPA/flowsa/wiki/Install-&-Run#reading-parquet-files) \
 &nbsp;&nbsp;&nbsp;&nbsp;[FLOWSA Development in PyCharm](https://github.com/USEPA/flowsa/wiki/Install-&-Run#flowsa-development-in-pycharm) \
 [Using FLOWSA](Using-FLOWSA)  \
-&nbsp;&nbsp;&nbsp;&nbsp;[Loading External Flow-By-Sector Method YAMLs](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#loading-external-flow-by-sector-method-yamls) \
+&nbsp;&nbsp;&nbsp;&nbsp;[Loading External FBS Method YAMLs](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#loading-external-flow-by-sector-method-yamls) \
 &nbsp;&nbsp;&nbsp;&nbsp;[API Keys](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#api-keys) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/USEPA/flowsa/wiki/Using-FLOWSA#troubleshooting) \
 [Contributing](https://github.com/USEPA/flowsa/wiki/Contributing) \
