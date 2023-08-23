@@ -68,13 +68,14 @@ USGS_WU_Coef | [USDA Water Use Coefficients](https://pubs.er.usgs.gov/publicatio
 Environmental data attributed to North American Industrial Classification (NAICS) Codes, formatted into standard 
 FlowBySector datasets. 
  
-Description | Code | Years | Number of methods of sector allocation |
---- | --- | --- | --- |
-Commercial RCRA-defined hazardous waste | CRHW_national_"year" | 2017 | 1 |
-Criteria and hazardous air emissions | CAP_HAP_national_"year" |  2017 | 1 |
-Employment | Employment_national_"year" | 2017 | 1 |
-Land use | Land_national_"year" |  2012 | 1 |
-Point source industrial releases to ground | GRDREL_national_"year" | 2017 | 1 |
-Point source releases to water | TRI_DMR_national_"year" | 2017 | 1 | 
-Water withdrawal | Water_national_"year" |  2010, 2015 | 3 |
-Water withdrawal | Water_state_"year" |  2015 | 1 |
+| Description | Code | Years | Geography | Number of methods of sector attribution | Comments | Last version that supports method |
+| --- | --- | --- | --- | --- | --- | --- |
+| Commercial RCRA-defined hazardous waste    | CRHW       | national        | 2017 | 1 |  |  |
+|                                            | CRHW       | state           | 2013, 2015, 2017, 2019 | 1 |  |  |
+| Criteria and hazardous air emissions       | CAP_HAP    | national        | 2017 | 1 |  |  |
+| Employment                                 | Employment | national        | 2017 | 1 |  |  |
+| Land use                                   | Land       | national, state | 2012 | 1 |  |  |
+| Point source industrial releases to ground | GRDREL     | national        | 2017 | 1 |  |  |
+| Point source releases to water             | TRI_DMR    | national        | 2017 | 1 |  |  |
+| Water withdrawal                           | Water      | national        | 2010, 2015 | 3 |  | drop support of m2, m3 in FLOWSAV2.0 |
+|                                            | Water      | state           | 2015 | 1 |  |  |
