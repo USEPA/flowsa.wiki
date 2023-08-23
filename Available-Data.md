@@ -70,12 +70,13 @@ FlowBySector datasets.
  
 | Description | Code | Years | Geography | Number of methods of sector attribution | Comments | Last version that supports method |
 | --- | --- | --- | --- | --- | --- | --- |
-| Commercial RCRA-defined hazardous waste    | CRHW       | national        | 2017 | 1 |  |  |
-|                                            | CRHW       | state           | 2013, 2015, 2017, 2019 | 1 |  |  |
-| Criteria and hazardous air emissions       | CAP_HAP    | national        | 2017 | 1 |  |  |
-| Employment                                 | Employment | national        | 2017 | 1 |  |  |
-| Land use                                   | Land       | national, state | 2012 | 1 |  |  |
-| Point source industrial releases to ground | GRDREL     | national        | 2017 | 1 |  |  |
-| Point source releases to water             | TRI_DMR    | national        | 2017 | 1 |  |  |
-| Water withdrawal                           | Water      | national        | 2010, 2015 | 3 |  | drop support of m2, m3 in FLOWSAV2.0 |
-|                                            | Water      | state           | 2015 | 1 |  |  |
+| Commercial RCRA-defined hazardous waste    | CRHW                      | national, state | 2013, 2015, 2017, 2019 | 1 | only have national version of 2017 |  |
+| Criteria and hazardous air emissions       | CAP_HAP                   | national, state | 2014, 2017, 2020 | 1 | only have state version of 2014  |  |
+| Electricity generation                     | Electricity_gen_emissions | national        | 2016 | 1 |  | drop support in FLOWSAv2.0 |
+| Employment                                 | Employment                | national, state | 2002, 2010, 2012-2020 | 1 | Not all years have both state and national |  |
+| Greenhouse gas emissions                   | GHG                       | national, state | 2012-2020 | 1 | | |
+| Land use                                   | Land                      | national, state | 2012 | 1 |  |  |
+| Point source industrial releases to ground | GRDREL                    | national, state | 2012-2020 | 1 | only have national versions of 2017, 2020 |  |
+| Point source releases to water             | TRI_DMR                   | national, state | 2012-2020 | 1 | only have national versions of 2017, 2020 |  |
+| Waste                                      | REI_waste                 | national        | 2012 | 1 |  |  |
+| Water withdrawal                           | Water                     | national, state        | 2010, 2015 | 3 | only have a state version for 2015 m1 | drop support of m2, m3 in FLOWSAv2.0 |
