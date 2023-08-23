@@ -71,7 +71,8 @@ FlowBySector datasets.
 | Description | Code | Years | Geography | Number of methods of sector attribution | Comments | Last version that supports method |
 | --- | --- | --- | --- | --- | --- | --- |
 | Commercial RCRA-defined hazardous waste    | CRHW                      | national, state | 2013, 2015, 2017, 2019 | 1 | only have national version of 2017 |  |
-| Criteria and hazardous air emissions       | CAP_HAP                   | national, state | 2014, 2017, 2020 | 1 | only have state version of 2014  |  |
+| Commercial Non-hazardous waste             | CNHW                      | national, state, CA | 2013, 2015, 2017, 2019 | 1 | only have national version of 2017 |  |
+| Criteria and hazardous air emissions       | CAP_HAP                   | national, state | 2014, 2018| 1 | only have state version of 2014, have 2014 version of only California (CA)  |  |
 | Electricity generation                     | Electricity_gen_emissions | national        | 2016 | 1 |  | drop support in FLOWSAv2.0 |
 | Employment                                 | Employment                | national, state | 2002, 2010, 2012-2020 | 1 | Not all years have both state and national |  |
 | Greenhouse gas emissions                   | GHG                       | national, state | 2012-2020 | 1 | | |
