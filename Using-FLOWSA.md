@@ -21,7 +21,6 @@ To create some Flow-By-Activity datasets, a user must register and create a pers
 Flow-By-Activity datasets that require an API key:
 1. [Census_CBP](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/Census_CBP.yaml)
 1. [Census_PEP_Population](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/Census_PEP_Population.yaml)
-1. EIA_AEO
 1. [USDA_CoA_Cropland](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/USDA_CoA_Cropland.yaml)
 1. [USDA_CoA_Cropland_NAICS](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/USDA_CoA_Cropland_NAICS.yaml)
 1. [USDA_CoA_Livestock](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/USDA_CoA_Livestock.yaml)
