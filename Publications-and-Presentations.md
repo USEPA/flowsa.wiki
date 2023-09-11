@@ -2,6 +2,7 @@
 - Birney, C.; Young, B.; Li, M.; Conner, M.; Specht, J.; Ingwersen, W.W. FLOWSA: A Python Package Attributing Resource Use, Waste, Emissions, and Other Flows to Industries. Appl. Sci. 2022, 12, 5742. https://doi.org/10.3390/app12115742
 
 ## Presentations
+- June 15, 2023 - [Fusing USEPA Waste Models: Hybrid Waste Life Cycle Assessment Models](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=358876&Lab=CESER), ISSST
 - June 23, 2022 - [FLOWSA: Environmental data preparation for life cycle assessment modeling and beyond](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=355505&Lab=CESER), ISSST
 - September 15, 2021 - [FLOWSA: An open-source python package for estimating direct US industry resource use, waste, emissions, and other flows](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=354369&Lab=CESER), ICOSEE 10th International Congress on Sustainability Science & Engineering
 - September 24, 2020 - [How methodological variation affects life cycle water withdrawal estimates for US industry](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=349839&Lab=CESER), American Center for Life Cycle Assessment (ACLCA)
