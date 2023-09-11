@@ -4,11 +4,10 @@ As a developer, all Flow-By-Activity and Flow-By-Sector [files](https://github.c
 `appdirs.user_data_dir()`
 
 ## Troubleshooting
-Ensure you have 5 folders within your local directory:
+Ensure you have 4 folders within your local directory:
 1. flowsa/Bibliography
 1. flowsa/FlowByActivity
 1. flowsa/FlowBySector
-1. flowsa/FlowBySectorMethodAnalysis
 1. flowsa/Log
 
 # Remote Storage
