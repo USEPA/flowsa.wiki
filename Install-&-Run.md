@@ -20,8 +20,6 @@ If no error is returned, the libraries are installed.
 # Example Code
 Example code is found in the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder.
 
-See [model.earth](https://model.earth/localsite/info/data/) for example code loading, subsetting, and saving Bureau of Labor Statistics County Industry Data.
-
 ## Reading Parquet Files
 FlowByActivity.py and FlowBySector.py generate parquet files. In python, use pandas to read the parquet file and save in another format. \
 \
