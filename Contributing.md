@@ -9,8 +9,13 @@ Please use separate commits for different functional changes to allow for git ch
 
 1. Write any functions needed to help pull, parse, and format the data in a single [script](https://github.com/USEPA/flowsa/tree/master/flowsa/data_source_scripts) with the same SourceName as that used in the flowbyactivitymethods yaml. Any functions written in this script should be called on in the method yaml.
 
-1. Generate the Flow-By-Activity dataset by running [flowbyactivity.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyactivity.py). This file houses the script that calls on the information in the flowbyactivitymethods yaml (1) and the functions specific to a data source (2).
-1. Update the [source catalog yaml](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml) with the information specific to the dataset. 
+1. Generate the Flow-By-Activity dataset by running 
+```
+import flowsa 
+flowsa.getFlowByActivity('EIA_MECS_Energy', '2018')
+```
+
+4. Update the [source catalog yaml](https://github.com/USEPA/flowsa/blob/master/flowsa/data/source_catalog.yaml) with the information specific to the dataset. 
  
 ## FlowByActivity Naming Convention
 Source dataset names are consistent across (1) the FlowByActivity dataset 'SourceName' columns, (2) the parquet file names,
@@ -39,7 +44,11 @@ A crosswalk linking a Flow-By-Activity's unique FlowNames to NAICS is required f
 
 1. Add any functions required to help allocate a Flow-By-Activity dataset to NAICS in the same py [file](https://github.com/USEPA/flowsa/tree/master/flowsa/data_source_scripts) used to generate the Flow-By-Activity. These functions are optional, dependent on the data source.
 
-1. Generate the Flow-By-Sector dataset by running [flowbyfunctions.py](https://github.com/USEPA/flowsa/blob/master/flowsa/flowbyfunctions.py), the script that calls on the information and functions specified in the flowbysectormethods yaml. 
+1. Generate the Flow-By-Sector dataset by running 
+```
+import flowsa 
+flowsa.getFlowBySector("Land_national_2012", download_FBAs_if_missing=True)
+```
 
 # Flow-By-Activity and Flow-By-Sector Naming Convention
 See explanation [here](https://github.com/USEPA/esupy/wiki/File-Naming-Structure).
