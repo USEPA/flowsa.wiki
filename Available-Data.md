@@ -1,9 +1,9 @@
-Flow-By-Activity and Flow-By-Sector datasets can be accessed without running any FLOWSA methods in Python, by instead accessing EPA's [Data Common server](https://dmap-data-commons-ord.s3.amazonaws.com/index.html?prefix=flowsa/). It is recommended to download data with the most recent "Last Modified" date and newest version number.
+Flow-By-Activity and Flow-By-Sector datasets can be accessed without running any FLOWSA methods in Python, but instead accessing EPA's [Data Common server](https://dmap-data-commons-ord.s3.amazonaws.com/index.html?prefix=flowsa/). It is recommended to download data with the most recent "Last Modified" date and newest version number. An explanation of the file naming schema can be found in the [esupy wiki](https://github.com/USEPA/esupy/wiki/File-Naming-Structure).
 
-Instructions for reading a parquet file in Python are found [here](https://github.com/USEPA/flowsa/wiki/Install-&-Run#reading-parquet-files) and an explanation of why we save the data as parquet files is found [here](https://github.com/USEPA/flowsa/wiki/Data-Storage#remote-storage).
+Data are stored as parquet files. Instructions for reading a parquet file in Python are found [here](https://github.com/USEPA/flowsa/wiki/Install-&-Run#reading-parquet-files) and an explanation of why we save the data as parquet files is found [here](https://github.com/USEPA/flowsa/wiki/Data-Storage#remote-storage).
 
 # Flow Classes
-Class | Description | FlowBySector Reference Unit | [Flow Types](./formatspecs/FlowBySector.md) |
+Class | Description | FlowBySector Reference Unit | Flow Types |
 --- | --- | --- | --- |
 Chemicals | Chemicals and groups of chemicals as defined in the [Federal Elementary Flow List](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List) | kg | Modeled as ELEMENTARY_FLOWS produced by sectors |
 Employment | Jobs | p | Modeled as ELEMENTARY_FLOWS produced by sectors |
@@ -17,8 +17,7 @@ Other | Misc flows used for supporting data | _varies_ | All types |
 *USD unit value varies by year and is reported like 'USD2012'
 
 # Flow-By-Activity Datasets
-Source data are imported and formatted into FlowByActivity datasets. The source data are only modified to meet column 
-formatting criteria, meaning units are not standardized across "Class" types.
+Source data are imported and formatted into [FlowByActivity](https://github.com/USEPA/flowsa/blob/master/format%20specs/FlowByActivity.md) datasets. The source data are only modified to meet column formatting criteria, meaning units are not standardized across "Class" types.
  
 Code | Dataset | Class | Geographic Scale | Description | Years | Last Version Supporting Method |
 ---  | ---     | ---   | ---              | ---         | ---   | ---                            |
@@ -74,8 +73,7 @@ USGS_SPARROW | [USGS SPARROW MAPPERS](https://www.usgs.gov/mission-areas/water-r
 USGS_WU_Coef | [USDA Water Use Coefficients](https://pubs.er.usgs.gov/publication/sir20095041) | Water | National | Method for estimating water withdrawals for livestock | 2005 |   |
 
 # Flow-By-Sector Datasets
-Environmental data attributed to North American Industrial Classification (NAICS) Codes, formatted into standard 
-FlowBySector datasets. 
+Environmental, economic, waste and other resource data attributed to economic sectors, generally [NAICS](https://www.census.gov/naics/) codes, formatted into standard [FlowBySector](https://github.com/USEPA/flowsa/blob/master/format%20specs/FlowBySector.md) datasets. 
  
 | Description | Code | Years | Geography | Number of methods of sector attribution | Comments | Last version that supports method |
 | --- | --- | --- | --- | --- | --- | --- |

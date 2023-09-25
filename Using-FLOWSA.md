@@ -16,7 +16,7 @@ _attribution_: The sectors through which activity uses, produces or receives the
 Flow-By-Sector method YAMLs and activity sets can be stored and run outside the FLOWSA repository. The files require a specific directory structure, where method YAMLs are stored in a "flowbysectormethods" folder and activity sets are stored in "flowbysectoractivitysets" folder within the same parent folder. See the [HIO](https://github.com/USEPA/HIO/tree/main/flowsa) GitHub repository for an example of how to structure externally saved FBS methods.
 
 # API Keys
-To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved within a manually created '.env' file labeled 'API_Keys.env' and stored in FLOWSA'S [modulepath](https://github.com/USEPA/flowsa/blob/3459d78ac4b70f21e97bd921b63d2edcf5ac2ec9/flowsa/settings.py#L9). See the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder for the setup of the ".env" file. All ".env" files are added to ["gitignore"](https://github.com/USEPA/flowsa/blob/master/.gitignore) and should never be uploaded to GitHub.
+To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved within a manually created '.env' file labeled 'API_Keys.env' and stored in FLOWSA'S modulepath(`flowsa.settings.MODULEPATH`). See the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder for the setup of the ".env" file. All ".env" files are added to ["gitignore"](https://github.com/USEPA/flowsa/blob/master/.gitignore) and should never be uploaded to GitHub.
 
 Flow-By-Activity datasets that require an API key:
 1. [Census_CBP](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/Census_CBP.yaml)
@@ -27,7 +27,7 @@ Flow-By-Activity datasets that require an API key:
 1. [USDA_IWMS](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/USDA_IWMS.yaml)
 
 To create an API key for:
-1. Census go [here](https://www.census.gov/data/developers/updates/new-discovery-tool.html)
+1. Census go [here](https://api.census.gov/data/key_signup.html)
 1. USDA_Quickstats go [here](https://quickstats.nass.usda.gov/api)
 1. EIA go [here](https://www.eia.gov/opendata/register.php)
 

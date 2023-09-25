@@ -1,7 +1,6 @@
 # [Wiki Home](Home)
 
 [Objectives](https://github.com/USEPA/flowsa/wiki#objectives) \
-&nbsp;&nbsp;&nbsp;&nbsp;[FLOWSA Output](https://github.com/USEPA/flowsa/wiki#Output-Files) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Projects Using FLOWSA Output](https://github.com/USEPA/flowsa/wiki#projects-using-flowsa-output) \
 [Install & Run](Install-&-Run) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Example Code](https://github.com/USEPA/flowsa/wiki/Install-&-Run#example-code) \

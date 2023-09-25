@@ -1,5 +1,5 @@
 # Local Storage
-As a developer, all Flow-By-Activity and Flow-By-Sector [files](https://github.com/USEPA/flowsa/wiki/GitHub-Contributors) are stored locally, outside the package. To check where the files are stored, run the following code in the python console: \
+All Flow-By-Activity and Flow-By-Sector files generated via FLOWSA or downloaded from [Data Commons](https://dmap-data-commons-ord.s3.amazonaws.com/index.html?prefix=flowsa/) are stored in a user's local directory. To check where the files are stored, run the following code in the python console: \
 `import appdirs` \
 `appdirs.user_data_dir()`
 
