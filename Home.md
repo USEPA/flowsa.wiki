@@ -18,3 +18,4 @@ FLOWSA has two objectives:
 
 # Projects Using FLOWSA Output
 1. FlowBySector datasets are used in the [USEEIO](https://github.com/USEPA/useeior) modeling efforts, where the NAICS are mapped to BEA sector codes and transformed into satellite tables for the purposes of environmentally-extended input-output modeling. 
+1. The USEPA developed prototype [Hybrid Input-Output](https://github.com/USEPA/HIO) Models to assess the direct and embedded environmental and economic impacts of waste management pathways for individual waste materials. 
