@@ -7,6 +7,9 @@
 - September 15, 2021 - [FLOWSA: An open-source python package for estimating direct US industry resource use, waste, emissions, and other flows](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=354369&Lab=CESER), ICOSEE 10th International Congress on Sustainability Science & Engineering
 - September 24, 2020 - [How methodological variation affects life cycle water withdrawal estimates for US industry](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=349839&Lab=CESER), American Center for Life Cycle Assessment (ACLCA)
 
+## Posters
+- September 26, 2023 - [USEPA Tools for Industrial Ecology Modeling (TIEM)](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=359467&Lab=CESER), ACLCA
+
 ## Flow-By-Sector Datasets
 Some Flow-By-Sector datasets are published on data.gov and can be accessed and cited as listed below. Datasets might have multiple releases, as the data.gov entries are updated with new FLOWSA releases. The versioning of the dataset releases do not correspond to the FLOWSA version, rather the dataset versions indicate that the values in the FBS have changed. The version of FLOWSA used to generate an FBS is identified in the data.gov entry.
 
