@@ -20,7 +20,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Flow-By-Activity Datasets](https://github.com/USEPA/flowsa/wiki/Available-Data#flow-by-activity-datasets) \
 &nbsp;&nbsp;&nbsp;&nbsp;[Flow-By-Sector Datasets](https://github.com/USEPA/flowsa/wiki/Available-Data#flow-by-sector-datasets) \
 [Data Storage](https://github.com/USEPA/flowsa/wiki/Data-Storage) \
-[EPA's Life Cycle Assessment (LCA) Tool Ecosystem](https://github.com/USEPA/flowsa/wiki/EPA's-Life-Cycle-Assessment-(LCA)-Tool-Ecosystem) \
+[EPA's Tools for Industrial Ecology](https://github.com/USEPA/flowsa/wiki/EPA's-Tools-for-Industrial-Ecology-Modeling-(TIEM)) \
 [Suggested Citations for FLOWSA and FBS Data](https://github.com/USEPA/flowsa/wiki/Suggested-Citations) \
 [Publications and Presentations](https://github.com/USEPA/flowsa/wiki/Publications-and-Presentations) \
 [Acknowledgements](https://github.com/USEPA/flowsa/wiki/Acknowledgements)
