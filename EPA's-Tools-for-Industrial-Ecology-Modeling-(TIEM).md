@@ -1,4 +1,4 @@
-FLOWSA is part of tool ecosystem created for the purposes of LCA modeling. FLOWSA relies on additional EPA tools to output Flow-By-Sector dataframes.
+FLOWSA is part of a suite of tools called [TIEM](https://www.epa.gov/land-research/tools-industrial-ecology-modeling-tiem) created for the purposes of improving access to data and making models more transparent for industrial ecology. FLOWSA relies on additional TIEM tools:
 
 1. [Federal-LCA-Commons-Elementary-Flow-List](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List) \
 Maps Flow-By-Activity flows to standardized FlowName and Context values. 
