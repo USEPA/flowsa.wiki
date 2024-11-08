@@ -32,6 +32,7 @@ To create an API key for:
 1. Census go [here](https://api.census.gov/data/key_signup.html)
 1. USDA_Quickstats go [here](https://quickstats.nass.usda.gov/api)
 1. EIA go [here](https://www.eia.gov/opendata/register.php)
+1. BLS go [here](https://data.bls.gov/registrationEngine/)
 
 # Output Files
 1. Flow-By-Activity parquets
