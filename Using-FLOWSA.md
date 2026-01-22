@@ -19,7 +19,7 @@ Flow-By-Sector method YAMLs and activity sets can be stored and run outside the 
 To create some Flow-By-Activity datasets, a user must register and create a personalized API key. The API key must be saved within a manually created '.env' file labeled 'API_Keys.env' and stored in FLOWSA'S modulepath(`flowsa.settings.MODULEPATH`). See the [examples](https://github.com/USEPA/flowsa/tree/master/examples) folder for the setup of the ".env" file. All ".env" files are added to ["gitignore"](https://github.com/USEPA/flowsa/blob/master/.gitignore) and should never be uploaded to GitHub.
 
 Flow-By-Activity datasets that require an API key (non-exhaustive list):
-1. [BLS_QCEW](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/BLS_QCEW.yaml)
+1. [BLS_CES](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/BLS_CES.yaml)
 1. [Census_CBP](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/Census_CBP.yaml)
 1. [Census_PEP_Population](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/Census_PEP_Population.yaml)
 1. [EIA_MECS_Energy](https://github.com/USEPA/flowsa/blob/master/flowsa/methods/flowbyactivitymethods/EIA_MECS_Energy.yaml)
